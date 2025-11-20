@@ -43,16 +43,16 @@ export default function About({ onNavigate }: AboutProps) {
             ABOUT ME
           </h2>
 
-          <p className="text-lg md:text-xl text-gray-300 leading-relaxed mx-auto max-w-3xl">
-            I&apos;m a 7th semester CSE (Artificial Intelligence) student at Sri Venkateshwara College of Engineering,
-            affiliated to VTU. I love designing clean, intuitive UI/UX and building frontend experiences where users can
-            move effortlessly and actually enjoy the interface.
+          <p className="text-lg md:text-xl text-gray-300 leading-relaxed mx-auto max-w-3xl mb-6">
+            I’m a CSE (Artificial Intelligence) student with a strong love for designing clean, intuitive UI/UX and building frontend experiences where users can move effortlessly and actually enjoy the interface. The blend of performance, storytelling, and design shapes the way I think about every digital experience I create.
+          </p>
+
+          <p className="text-lg md:text-xl text-gray-300 leading-relaxed mx-auto max-w-3xl mb-6">
+            Beyond that, I’m also a trained classical dancer, a CCRT (Central Government) scholarship holder, a Guinness Book of World Records holder, and an actor in the Tamil film industry.
           </p>
 
           <p className="text-lg md:text-xl text-gray-300 leading-relaxed mx-auto max-w-3xl">
-            Beyond tech, I&apos;m a classical Kuchipudi dancer, a Guinness World Records performer, and I&apos;ve acted
-            as the second lead in Tamil TV serials. That blend of performance, storytelling, and design heavily shapes
-            how I think about digital experiences.
+            Overall, I’m building a career where technology, creativity, and performance come together to create experiences that are not just functional, but memorable.
           </p>
         </motion.div>
 

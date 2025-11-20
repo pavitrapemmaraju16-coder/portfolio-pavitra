@@ -10,8 +10,15 @@ interface HeroProps {
 export default function Hero({ onNavigate }: HeroProps) {
   const heroRef = useRef(null)
 
+  const handleTap = (e: any) => {
+    // Ignore taps on interactive elements so their own handlers still run
+    const target = e.target as HTMLElement
+    if (target && target.closest && target.closest('button,a,input,textarea,select')) return
+    onNavigate('about')
+  }
+
   return (
-    <section ref={heroRef} className="relative h-screen flex items-center justify-center overflow-hidden bg-black">
+    <section onClick={handleTap} ref={heroRef} className="relative h-screen flex items-center justify-center overflow-hidden bg-black">
       {/* Parallax background layers */}
       <div className="absolute inset-0 opacity-30 pointer-events-none">
         <div className="absolute top-20 left-10 w-96 h-96 bg-blue-500 rounded-full mix-blend-screen blur-3xl"></div>
@@ -105,7 +112,7 @@ export default function Hero({ onNavigate }: HeroProps) {
         className="absolute bottom-8 left-1/2 transform -translate-x-1/2 z-20"
       >
         <div className="flex flex-col items-center gap-2">
-          <span className="text-blue-400 text-sm">Scroll to explore</span>
+          <span className="text-blue-400 text-sm">Tap to explore</span>
           <svg className="w-6 h-6 text-blue-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
             <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 14l-7 7m0 0l-7-7m7 7V3" />
           </svg>
